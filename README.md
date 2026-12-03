@@ -8,6 +8,8 @@
   Native ARMv7 Linux Kali-style Smartphone OS for <b>Samsung Galaxy M01 Core (SM-M013F / a01core, MediaTek MT6739WW)</b> built on postmarketOS + custom kernel patches + Cyberpunk touch shell.
 </p>
 
+> **Note:** This project is still under active development and is **not finished yet** — more updates, hardware refinements, and new features are on the way!
+
 ---
 
 ## Features
