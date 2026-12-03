@@ -1,0 +1,5 @@
+#!/bin/sh
+rc-update add mtk-connsys default 2>/dev/null || true
+mkdir -p /var/lib/tinydm
+ln -sf /usr/share/xsessions/cyberos.desktop /var/lib/tinydm/default-session.desktop
+exit 0

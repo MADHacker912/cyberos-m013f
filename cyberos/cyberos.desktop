@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=CyberOS
+Comment=Cyberpunk Mobile Shell
+Exec=/usr/bin/cyberos-session
+Type=Application

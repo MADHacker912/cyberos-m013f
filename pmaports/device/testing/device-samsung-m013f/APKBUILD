@@ -1,0 +1,36 @@
+# Reference: <https://postmarketos.org/devicepkg>
+maintainer="Obito <obito@cyberdeck.local>"
+pkgname=device-samsung-m013f
+pkgdesc="Samsung Galaxy M01 Core"
+pkgver=1
+pkgrel=4
+url="https://postmarketos.org"
+license="MIT"
+arch="armv7"
+options="!check !archcheck !strip"
+install="$pkgname.post-install"
+depends="
+	linux-samsung-m013f
+	mkbootimg
+	postmarketos-base
+"
+makedepends="devicepkg-dev"
+source="
+	deviceinfo
+	kernel-cmdline.conf
+	cyberos-assets.tar.gz
+"
+
+build() {
+	devicepkg_build $startdir $pkgname
+}
+
+package() {
+	devicepkg_package $startdir $pkgname
+	cp -a "$srcdir"/cyberos_root/* "$pkgdir"/
+}
+sha512sums="
+3c3f0939afebb641229536498f31826344893c2c244460813944e15cf68e3619213fd2ade58b8d1a2129f3b5b5545a70a13b560f583f5b62672cb394ab94f41e  deviceinfo
+b0961bdc505b550d424c75cb461a736945439e493521849f54f1e5516003ba4c99ea205b115e7fb641b126dbe16783782db64c84ee3b8fb9dce0c01cd70ef114  kernel-cmdline.conf
+c6b9877cbdc6e0956759bc045c4284448efeb222018eff5623021b80eb213b75339df68bb6253b67ddeb8727ca10ccd0266f50d7cd09ef5de95233016e684554  cyberos-assets.tar.gz
+"

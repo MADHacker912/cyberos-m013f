@@ -1,0 +1,33 @@
+<openbox_config xmlns="http://openbox.org/3.4/rc">
+  <margins>
+    <top>68</top>
+    <bottom>72</bottom>
+    <left>0</left>
+    <right>0</right>
+  </margins>
+  <desktops>
+    <number>1</number>
+  </desktops>
+  <applications>
+    <application name="cyberos-topbar">
+      <decor>no</decor>
+      <layer>above</layer>
+      <skip_taskbar>yes</skip_taskbar>
+      <position force="yes"><x>0</x><y>0</y></position>
+    </application>
+    <application name="cyberos-navbar">
+      <decor>no</decor>
+      <layer>above</layer>
+      <skip_taskbar>yes</skip_taskbar>
+      <position force="yes"><x>0</x><y>1408</y></position>
+    </application>
+    <application name="cyberos-shell">
+      <decor>no</decor>
+      <position force="yes"><x>0</x><y>68</y></position>
+    </application>
+    <application type="normal">
+      <decor>no</decor>
+      <maximized>yes</maximized>
+    </application>
+  </applications>
+</openbox_config>

@@ -1,0 +1,13 @@
+#!/sbin/openrc-run
+description="Initialize MediaTek MT6739 CONSYS Wi-Fi and Bluetooth"
+
+depend() {
+    need localmount modules
+    before networkmanager wpa_supplicant bluetooth
+}
+
+start() {
+    ebegin "Starting MediaTek CONSYS Wi-Fi/BT"
+    python3 /usr/bin/mtk_connsys_init.py >/var/log/mtk-connsys.log 2>&1 || true
+    eend 0
+}
